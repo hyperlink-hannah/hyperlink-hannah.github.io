@@ -2,7 +2,6 @@ source:      .
 destination: ./_site
 includes:    ./_includes
 baseurl: ""
-
-collections:
-  projects:
-    output: true
+exclude:
+  - README.md
+  - MY_DETAILS.md

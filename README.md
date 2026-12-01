@@ -1,36 +1,13 @@
-# Martin Saveski's Website
+# Hannah Fried's Website
 
-## Updates guide
-Change one of the files in `_data`, unless you are changing the look of the website.
+Live at https://hyperlink-hannah.github.io, served by GitHub Pages from the `master` branch.
 
-Test changes with:
-```
-jekyll serve
-```
+## Updating
+Edit the files in `_data`:
+- `main_info.yaml`: name, title, email, photo, and social links (leave a link out to hide its icon)
+- `experience.yaml`: the Vita timeline (`category: work` shows on the left, `school` on the right)
+- `publications.yaml`: papers; the Publications section and nav link appear once this list has entries
 
-Push to the ML web directory:
-```
-rm -rf public_html
-mkdir public_html
-```
-```
-./__deploy.sh
-```
+The bio is in `index.html`. Pushes to `master` rebuild the site in about a minute.
 
-More info on the [Media Lab wiki](http://wiki.media.mit.edu/view/Necsys/WebPagePersonal).
-
-**Stanford links**
-- Use fetch!
-- [Basic WWW for Individual Users](https://uit.stanford.edu/service/web/centralhosting/howto_user)
-- [AFS File Transfer](https://uit.stanford.edu/service/afs/file-transfer/macintosh)
-
-
-## External Libraries
-- Framework: [Jekyll](http://jekyllrb.com/)
-- CSS
-  - [Skeleton](getskeleton.com)
-  - Tabs: [Skeleton Tabs](https://github.com/nathancahill/skeleton-tabs)
-  - Experience: [Timeline](https://codepen.io/NilsWe/pen/FemfK)
-  - Icons: [Font Awesome](http://fontawesome.io/)
-- JS
-  - [Jquery (3.1.1)](https://jquery.com/)
+Template by [Martin Saveski](https://github.com/msaveski/www_personal) (Jekyll, Skeleton CSS, Font Awesome).
